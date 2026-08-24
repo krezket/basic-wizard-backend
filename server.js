@@ -139,7 +139,7 @@ app.post('/api/astrologer', async (req, res) => {
                         theme: 'dark',
                         language: 'EN',
                         transparent_background: true,
-                        custom_title: `${userData.wizardName}'s Birth Chart`,
+                        custom_title: `Birth Chart: ${userData.wizardName}`,
                 }
         };
 
